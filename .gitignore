@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Configurações e segredos locais
+.bora_ouvir_config.json
+.env
+
+# Mídias geradas e caches locais
+audiobooks_gerados/
+efeitos_sonoros/
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.part
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
